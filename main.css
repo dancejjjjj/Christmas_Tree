@@ -12,7 +12,7 @@ body {
   box-sizing: border-box;
 }
 
-/* Tree */
+/* --------------------- Tree --------------------- */
 #tree {
   position: relative;
   width: fit-content;
@@ -33,4 +33,19 @@ body {
 .outline {
   background: transparent;
   color: inherit;
+}
+
+/* --------------------- Gift --------------------- */
+.gift {
+  position: absolute;
+  width: 10%;
+  transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+  pointer-events: none;
 }
