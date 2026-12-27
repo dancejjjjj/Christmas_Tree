@@ -11,8 +11,8 @@
     <p id="count">0 messages!</p>
     <p id="hint" hidden>tap the tree where you want your gift!</p>
 
-    <div>
-      <img src="Assets/Tree.png" alt="A Christmas Tree!" />
+    <div id="tree">
+      <img id="treeImg" src="Assets/Tree.png" alt="A Christmas Tree!" />
     </div>
 
     <button id="hangButton">leave me a gift!</button>
@@ -24,21 +24,21 @@
         <p>Pick a gift:</p>
         <div id="picker">
           <label>
-            <input type="radio" name="gift" value="Box1.png" />
-            <img src="Assets/Box1.png" />
+            <input type="radio" name="gift" value="Box1.png" checked />
+            <img src="Assets/Box1.png" alt="Gift box 1" />
           </label>
           <label>
             <input type="radio" name="gift" value="Box2.png" />
-            <img src="Assets/Box2.png"
-          /></label>
+            <img src="Assets/Box2.png" alt="Gift box 2" />
+          </label>
           <label>
             <input type="radio" name="gift" value="Box3.png" />
-            <img src="Assets/Box3.png"
-          /></label>
+            <img src="Assets/Box3.png" alt="Gift box 3" />
+          </label>
           <label>
             <input type="radio" name="gift" value="Heart.png" />
-            <img src="Assets/Heart.png"
-          /></label>
+            <img src="Assets/Heart.png" alt="Heart gift" />
+          </label>
         </div>
 
         <label for="nameInput">your name</label>

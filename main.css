@@ -3,13 +3,19 @@ body {
   color: white;
   text-align: center;
   font-family: cursive;
-  font-size: min(18px);
+  font-size: 18px;
   padding: 16px;
   min-height: 100vh;
 }
 
 * {
   box-sizing: border-box;
+}
+
+/* /* turn of Anti aliasing */
+img {
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
 }
 
 /* --------------------- Tree --------------------- */
@@ -40,6 +46,7 @@ body {
   position: absolute;
   width: 10%;
   transform: translate(-50%, -50%);
+  cursor: pointer;
 }
 
 .gift:hover {
@@ -48,4 +55,43 @@ body {
 
 #tree.placing .gift {
   pointer-events: none;
+}
+
+#writeBox[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#picker {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: center;
+  gap: 8px;
+}
+
+#picker input {
+  position: absolute;
+  opacity: 0;
+}
+
+#picker img {
+  width: 56px;
+  height: 56px;
+  padding: 4px;
+  object-fit: contain;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#picker input:checked + img {
+  border-color: green;
+  background: #e5f3e9;
 }
